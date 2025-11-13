@@ -14,7 +14,7 @@ website:
 format:
   html:
     theme:
-      - superhero
+      - cyborg
       - brand
     css: styles.css
     toc: true
